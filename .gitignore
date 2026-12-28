@@ -1,4 +1,11 @@
 # game files never belong in this repository
 *.pkg
 *.elf
+*.self
+*.bin
 __pycache__/
+/source/extracted/
+/source/analysis/
+/source/build/
+/source/patch/
+/source/out/

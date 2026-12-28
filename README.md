@@ -92,6 +92,10 @@ healing still works. In FFX, enemies can still dismiss an aeon.
 - Tested on a PS5 (firmware 12.70) with PS5Upload. Not tested on a PS4 or with other cheat tools.
 - The patch writes no files of its own and does not use the network. Your choices are kept in your normal game save.
 
+## Source code
+
+The source and a script that builds these files from it are in the folder [`source`](source).
+
 ## Credits
 
 - Based on [FFX-60fps](https://github.com/peternguyenst/FFX-60fps), the PC mod by peternguyenst (Apache License 2.0, copy in
