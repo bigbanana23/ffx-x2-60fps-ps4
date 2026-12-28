@@ -1,0 +1,4 @@
+# game files never belong in this repository
+*.pkg
+*.elf
+__pycache__/
